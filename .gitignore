@@ -1,4 +1,3 @@
-# Large installer files — upload to GitHub Releases instead
-*.7z
 *.zip
+*.7z
 *.tar.*
