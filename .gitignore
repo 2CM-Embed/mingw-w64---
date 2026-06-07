@@ -1,3 +1,28 @@
-*.zip
+# 安装包 — 通过 GitHub Release 上传
 *.7z
+*.zip
+*.tar
 *.tar.*
+*.rar
+*.iso
+*.msi
+*.exe
+*.dmg
+
+# 系统文件
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.DS_Store
+
+# IDE / 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 临时文件
+*.tmp
+*.temp
+*.log
